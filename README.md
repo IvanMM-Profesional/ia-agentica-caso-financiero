@@ -1,7 +1,7 @@
 # IA agéntica en un proceso financiero: caso de estudio
 
-> *Consulting case study: redesign of a fictitious loan-application process with three AI agents and a mandatory final human decision.*
-> *Includes AS-IS/TO-BE process maps, business rules, AI governance notes and a tested Python prototype with a tamper-evident JSON audit log.*
+> *Caso de consultoría: rediseño de un proceso ficticio de solicitud de préstamo con tres agentes de IA y una decisión humana final obligatoria.*
+> *Incluye los mapas del proceso actual y del rediseñado, las reglas de negocio, notas de gobierno de la IA y un prototipo en Python probado, con un registro de auditoría en JSON que delata cualquier manipulación.*
 
 **Caso ficticio.** El proceso, la entidad, las personas, los documentos y los parámetros de negocio son inventados y solo sirven para ilustrar el enfoque.
 
