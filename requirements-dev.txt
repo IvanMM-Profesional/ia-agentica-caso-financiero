@@ -1,0 +1,3 @@
+pytest>=8
+# Opcional, solo para el modelo real:
+# anthropic

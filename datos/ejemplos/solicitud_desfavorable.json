@@ -1,0 +1,23 @@
+{
+  "_aviso": "CASO FICTICIO. Ninguna persona, documento ni importe corresponde a datos reales.",
+  "id_solicitud": "SOL-FICT-0002",
+  "fecha_solicitud": "2026-11-05",
+  "solicitante": {
+    "nombre": "Persona Ficticia Dos",
+    "id_documento": "DOC-FICTICIO-0002",
+    "fecha_nacimiento": "1979-09-21",
+    "ingresos_netos_mensuales_declarados": 1900.0,
+    "deudas_mensuales": 700.0
+  },
+  "prestamo": {
+    "importe": 40000.0,
+    "plazo_meses": 84,
+    "finalidad": "consumo_general",
+    "tipo_interes_anual": 0.075
+  },
+  "documentos": [
+    {"tipo": "documento_identidad", "fecha_caducidad": "2029-02-14"},
+    {"tipo": "justificante_ingresos", "fecha_emision": "2026-10-31", "ingresos_netos_mensuales": 1900.0},
+    {"tipo": "extracto_bancario", "fecha_emision": "2026-11-01"}
+  ]
+}

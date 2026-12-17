@@ -1,0 +1,16 @@
+[project]
+name = "caso-prestamo"
+version = "1.0.0"
+description = "Caso de estudio ficticio: solicitud de préstamo con agentes y aprobación humana final"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Iván Miura Márquez" }]
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
